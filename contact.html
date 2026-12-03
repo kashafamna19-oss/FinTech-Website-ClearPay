@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact the ClearPay team.">
+<title>Contact | ClearPay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="clearpay.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="clearpay.html"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> ClearPay</a>
+    <ul class="nav-links" id="menu">
+      <li><a href="clearpay.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark or light theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="section page-top" id="contact" aria-labelledby="contact-h">
+  <div class="container narrow">
+    <h1 id="contact-h" class="center">Contact us</h1>
+    <form class="card" id="form" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" autocomplete="name" aria-describedby="nameErr">
+      <p class="error" id="nameErr" role="alert"></p>
+      <label for="email">Email</label>
+      <input type="email" id="email" autocomplete="email" aria-describedby="emailErr">
+      <p class="error" id="emailErr" role="alert"></p>
+      <label for="msg">Message</label>
+      <textarea id="msg" rows="5" aria-describedby="msgErr"></textarea>
+      <p class="error" id="msgErr" role="alert"></p>
+      <button class="btn btn-coral" type="submit">Send message</button>
+      <p class="success" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div><p class="logo"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> ClearPay</p><p>Simple, secure, transparent payments.</p></div>
+    <nav aria-label="Footer navigation"><h2>Links</h2>
+      <ul><li><a href="clearpay.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <div><h2>Contact</h2><p>hello@clearpay.example</p><p>&copy; 2026 ClearPay (fictional demo)</p></div>
+  </div>
+</footer>
+
+<script src="clearpay.js" defer></script>
+</body>
+</html>
