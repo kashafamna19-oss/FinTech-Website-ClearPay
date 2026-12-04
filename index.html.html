@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ClearPay - Simple, secure, transparent payments.">
+<title>ClearPay | Simple, Secure, Transparent Payments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="clearpay.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="index.html"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> ClearPay</a>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark or light theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <span class="blob b1" aria-hidden="true"></span>
+  <span class="blob b2" aria-hidden="true"></span>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Fintech made simple</p>
+      <h1>Payments that are <span class="rotor" id="rotor">clear</span>.</h1>
+      <p class="lead">Accept payments, track every fee and grow with confidence. No hidden charges, ever.</p>
+      <div class="btn-row">
+        <a class="btn btn-coral" href="pricing.html">See pricing <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="features.html">Explore features</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="card-svg" viewBox="0 0 360 220" role="img" aria-label="Illustration of a ClearPay payment card">
+        <defs>
+          <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C6CF0"/><stop offset="1" stop-color="#2B1F7A"/></linearGradient>
+        </defs>
+        <rect width="360" height="220" rx="22" fill="url(#cg)"/>
+        <circle cx="300" cy="40" r="90" fill="#FF6B5B" opacity=".18"/>
+        <circle cx="330" cy="190" r="70" fill="#fff" opacity=".07"/>
+        <rect x="28" y="52" width="46" height="34" rx="7" fill="#FFC857"/>
+        <path d="M28 69h46M51 52v34" stroke="#C9972E" stroke-width="2"/>
+        <text x="28" y="132" fill="#fff" font-family="Inter,sans-serif" font-size="20" letter-spacing="3">4821 •••• •••• 0925</text>
+        <text x="28" y="182" fill="#D9D4FF" font-family="Inter,sans-serif" font-size="13">CLEARPAY MERCHANT</text>
+        <text x="236" y="40" fill="#fff" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="18">ClearPay</text>
+      </svg>
+      <div class="chip c1"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Payment received <strong>$240.00</strong></div>
+      <div class="chip c2"><i class="fa-solid fa-lock" aria-hidden="true"></i> Encrypted</div>
+      <div class="chip c3"><i class="fa-solid fa-receipt" aria-hidden="true"></i> Fee <strong>$0.20</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="ticker" aria-label="Businesses that use ClearPay">
+  <div class="ticker-track" aria-hidden="true">
+    <span>NorthCart</span><span>BlueLoom</span><span>Urban Bazaar</span><span>PixelMart</span><span>GreenCrate</span><span>Swift Foods</span>
+    <span>NorthCart</span><span>BlueLoom</span><span>Urban Bazaar</span><span>PixelMart</span><span>GreenCrate</span><span>Swift Foods</span>
+  </div>
+</section>
+
+<section class="section" id="how" aria-labelledby="how-h">
+  <div class="container">
+    <h2 id="how-h" class="center reveal">Start accepting payments in 3 steps</h2>
+    <div class="grid grid-3 steps">
+      <article class="card center"><span class="num">1</span><i class="fa-solid fa-user-plus ico" aria-hidden="true"></i><h3>Create account</h3><p>Sign up in two minutes. No paperwork.</p></article>
+      <article class="card center"><span class="num">2</span><i class="fa-solid fa-link ico" aria-hidden="true"></i><h3>Connect your store</h3><p>Add a payment link or plug in our checkout.</p></article>
+      <article class="card center"><span class="num">3</span><i class="fa-solid fa-sack-dollar ico" aria-hidden="true"></i><h3>Get paid</h3><p>Money lands in your account the next day.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section stats" aria-labelledby="stats-h">
+  <div class="container">
+    <h2 id="stats-h" class="center reveal">Trusted by growing businesses</h2>
+    <div class="grid grid-3">
+      <article class="card center"><p class="stat"><span class="counter" data-target="12000">0</span>+</p><p>Active merchants</p></article>
+      <article class="card center"><p class="stat"><span class="counter" data-target="99">0</span>.9%</p><p>Uptime</p></article>
+      <article class="card center"><p class="stat"><span class="counter" data-target="40">0</span>+</p><p>Countries supported</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="dash-h">
+  <div class="container dash reveal">
+    <div>
+      <h2 id="dash-h">See every rupee, every fee</h2>
+      <p>Your live dashboard shows revenue, fees and payouts in one clear view. Nothing hidden, nothing confusing.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Real-time revenue charts</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Fee breakdown per transaction</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> One-click reports</li></ul>
+    </div>
+    <div class="mock" role="img" aria-label="Illustration of a bar chart showing growing monthly revenue">
+      <div class="bars" aria-hidden="true">
+        <span style="--h:35%"></span><span style="--h:52%"></span><span style="--h:44%"></span><span style="--h:68%"></span><span style="--h:60%"></span><span style="--h:82%"></span><span style="--h:95%"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="test-h">
+  <div class="container">
+    <h2 id="test-h" class="center reveal">What customers say</h2>
+    <div class="slides" aria-live="polite">
+      <article class="card slide active"><span class="avatar" aria-hidden="true">AK</span><p>"ClearPay showed me every fee. Finally no surprises."</p><p><strong>Ali Khan, Store Owner</strong></p></article>
+      <article class="card slide"><span class="avatar" aria-hidden="true">UR</span><p>"Setup took ten minutes and payouts are always on time."</p><p><strong>Usman Raza, Startup Founder</strong></p></article>
+      <article class="card slide"><span class="avatar" aria-hidden="true">HA</span><p>"Reports are clean and make my accounting easy."</p><p><strong>Hamza Ahmed, Accountant</strong></p></article>
+    </div>
+    <div class="center btn-row">
+      <button class="btn btn-outline" id="prev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+      <button class="btn btn-outline" id="next" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-h">
+  <div class="container narrow">
+    <h2 id="faq-h" class="center reveal">Frequently asked questions</h2>
+    <div class="faq reveal">
+      <h3><button class="faq-q" id="q1" aria-expanded="false" aria-controls="a1">Is ClearPay secure?</button></h3>
+      <div class="faq-a" id="a1" role="region" aria-labelledby="q1"><div><p>Yes. All data is encrypted and we use two-factor authentication.</p></div></div>
+      <h3><button class="faq-q" id="q2" aria-expanded="false" aria-controls="a2">Are there hidden fees?</button></h3>
+      <div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div><p>No. Use the pricing calculator to see your exact cost.</p></div></div>
+      <h3><button class="faq-q" id="q3" aria-expanded="false" aria-controls="a3">How fast are payouts?</button></h3>
+      <div class="faq-a" id="a3" role="region" aria-labelledby="q3"><div><p>Most payouts arrive within one business day.</p></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div><p class="logo"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> ClearPay</p><p>Simple, secure, transparent payments.</p></div>
+    <nav aria-label="Footer navigation"><h2>Links</h2>
+      <ul><li><a href="index.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <div><h2>Contact</h2><p>hello@clearpay.example</p><p>&copy; 2026 ClearPay (fictional demo)</p></div>
+  </div>
+</footer>
+
+<script src="clearpay.js" defer></script>
+</body>
+</html>
